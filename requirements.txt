@@ -1,8 +1,5 @@
-stim>=1.14
-pymatching>=2.2
-qiskit>=1.3
-scikit-learn>=1.5
-numpy>=2.0
-pandas>=2.2
-matplotlib>=3.9
-ipykernel
+numpy>=2.0.0
+pandas>=2.0.0
+matplotlib>=3.8.0
+quantum-metal @ git+https://github.com/barkol/qiskit-metal@e4d184061d390511652f08388f1a18a56ff31483
+
